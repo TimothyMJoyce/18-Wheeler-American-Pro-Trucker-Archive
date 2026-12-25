@@ -1,0 +1,20 @@
+# Game disc images, ROMs, and archives — never commit copyrighted game data
+ISOs/
+*.iso
+*.ciso
+*.gcm
+*.rvz
+*.wia
+*.gdi
+*.cue
+*.bin
+*.raw
+*.img
+*.chd
+*.7z
+*.zip
+*.rar
+*.bca
+
+# External PortPipeline repository
+PortPipeline/
